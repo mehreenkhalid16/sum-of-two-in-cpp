@@ -1,2 +1,2 @@
 # sum-of-two-in-cpp
-Sum of two numbers in C++
+This  program calculates the sum of two numbers.
